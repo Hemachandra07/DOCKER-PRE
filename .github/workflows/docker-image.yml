@@ -29,7 +29,7 @@ jobs:
           context: ./SPRINGBOOT-EMPLOYEE
           file: ./SPRINGBOOT-EMPLOYEE/backend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-back77:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-back7:latest
 
       - name: Build and push frontend image
         uses: docker/build-push-action@v5
@@ -37,4 +37,4 @@ jobs:
           context: ./EMPLOYEE-REACT
           file: ./EMPLOYEE-REACT/frontend.Dockerfile
           push: true
-          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-front77:latest
+          tags: ${{ secrets.DOCKERHUB_USERNAME }}/docker-front7:latest
